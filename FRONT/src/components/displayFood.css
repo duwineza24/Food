@@ -1,0 +1,148 @@
+.food-container {
+  padding: 30px;
+  background-color: #fafafa;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.update-form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 0 auto 30px auto;
+}
+
+.update-form h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.update-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.update-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4caf50;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.update-form button:hover {
+  background-color: #45a049;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.food-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.food-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.food-card h4 {
+  margin: 8px 0;
+  color: #333;
+}
+
+.food-price {
+  color: #e91e63;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.food-description {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+  min-height: 40px;
+}
+
+.food-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.food-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+.food-actions button:first-child {
+  background-color: #2196f3;
+}
+
+.food-actions button:first-child:hover {
+  background-color: #1976d2;
+}
+
+.food-actions button:last-child {
+  background-color: #f44336;
+}
+
+.food-actions button:last-child:hover {
+  background-color: #d32f2f;
+}
+
+.add-food-btn {
+  display: block;
+  margin: 40px auto 0 auto;
+  padding: 12px 20px;
+  background-color: #4caf50;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-food-btn:hover {
+  background-color: #45a049;
+}
+
+.food-container p {
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+}

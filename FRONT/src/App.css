@@ -1,0 +1,28 @@
+/* --- Styles for the rest of the application --- */
+
+/* Base container styling */
+.app-container {
+  min-height: 100vh; /* Ensure it covers the whole screen */
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* LIGHT Theme for the Body/Container */
+.app-container.light {
+  background-color: #ffffff; /* White background */
+  color: #1a1a1a; /* Dark text */
+}
+
+/* DARK Theme for the Body/Container */
+.app-container.dark {
+  background-color: #1e1e1e; /* Dark background */
+  color: #f0f0f0; /* Light text */
+}
+
+/* --- You may also need to target the content inside the main-view --- */
+.app-container.dark .main-view h1,
+.app-container.dark .main-view p,
+.app-container.dark .main-view label {
+  color: #f0f0f0; /* Ensure internal text is light */
+}
+
+/* ... keep all your existing .navbar.light and .navbar.dark CSS ... */
